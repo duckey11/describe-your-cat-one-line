@@ -15,11 +15,11 @@ LINE = (
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    os.chmod("/output", 0o755)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
         f.write(LINE)
-    os.chmod("/output/entry.txt", 0o644)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
