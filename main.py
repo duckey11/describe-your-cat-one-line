@@ -10,7 +10,7 @@ import os
 LINE = (
     "Milo, a bow-legged orange tabby with one torn ear, holds his 4 a.m. "
     "inspection of every shut door in the flat, then files his report by "
-    "knocking my glasses off the nightstand."
+    "swatting my glasses off the nightstand."
 )
 
 
